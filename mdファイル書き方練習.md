@@ -4,21 +4,18 @@ mdとはマークダウンの略。  htmlマークアップせずに、自動的
 ## マークダウン記法
 
 
-### 大きさ　　
-# h1　　
-## h2　　
-### h3　　
+## 大きさ  
+# h1  
+## h2  
+### h3
 
-### リンク  
+## リンク  
 [yahoo](http://yahoo.co.jp)  
 
-### Block quote　　
+## Block quote　　
 >  Block quote
 
-
-### code  
+## code  
 `code`
-
-
 
 END
